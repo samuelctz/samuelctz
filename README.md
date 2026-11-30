@@ -14,7 +14,7 @@ I like turning operational data into business decisions: finding where processes
 - Saved **4 man-hours per day** through a warehouse planning and demand-visibility project
 
 ### 📂 Featured projects
-- [**Portfolio Optimisation**](https://github.com/samuelctz/Foundation-for-Business-Analytics): compares regression-based portfolio techniques (MinVar, LASSO, Ridge, constraints, blending) to find which hold up out of sample (NUS DBA5106)
+- [**Portfolio Optimisation**](https://github.com/samuelctz/Foundation-for-Business-Analytics): compares regression-based portfolio techniques (MinVar, LASSO, Ridge, constraints, blending) to find which hold up out of sample
 
 ### 🛠️ Tools
 Python · R · Power BI · Excel · Pandas · NumPy · scikit-learn · SciPy
